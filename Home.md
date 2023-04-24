@@ -1,2 +1,2 @@
-Welcome to the taller01-AnthonyJ7 wiki!
-[Pilares fundamentales de las POO.pdf](https://github.com/ProgOrientadaObjetos-P-A-AA2023/taller01-AnthonyJ7/files/11279438/Pilares.fundamentales.de.las.POO.pdf)
+
+![Wiki POO ](https://user-images.githubusercontent.com/116179052/233879888-4b00ed1c-8f6b-4814-818d-3cb7ff1b0ae6.jpg)
